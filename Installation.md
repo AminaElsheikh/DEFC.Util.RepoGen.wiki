@@ -34,8 +34,11 @@ Example configuration:
 }
 ```
 **2. Verify Connection**
+
 Ensure that the connection string is correct and can successfully connect to your SQL Server.
+
 ---
+
 ## Running RepoGen
 
 After installation and configuration, you can run RepoGen to generate repositories and map stored procedures.
