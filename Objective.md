@@ -37,7 +37,7 @@ public class OrderRepository : IOrderRepository
     }
 }
 ```
-With RepoGen, you generate it automatically via:
+With **RepoGen**, you generate it automatically via:
 ```bash
 dotnet tool run RepoGen map --sp sp_GetAllOrders --repo Orders
 ```
