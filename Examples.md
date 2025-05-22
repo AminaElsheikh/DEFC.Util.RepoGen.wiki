@@ -9,6 +9,7 @@ to generate repositories and unit of work patterns for SQL Server stored procedu
 
 - **Example Usage**: 
 > See the [Step-by-step practice sample repository guide](https://github.com/AminaElsheikh/DEFC.Util.RepoGen-SampleStore)
+
 > See the [Step-by-step practice sample repository with MODEL_CUSOM  guide](https://github.com/AminaElsheikh/DEFC.Util.RepoGen-SampleStore/blob/main/Custom-Model-README.md)
 
 The sample app includes:
