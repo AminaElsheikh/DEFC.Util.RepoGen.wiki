@@ -42,7 +42,7 @@ With RepoGen, you generate it automatically via:
 dotnet tool run RepoGen map --sp sp_GetAllOrders --repo Orders
 ```
 ## Outcome
-By using DEFC.Util.RepoGen, your development team can:
+By using `DEFC.Util.RepoGen`, your development team can:
 - Focus more on core business logic
 - Enforce architectural standards
 - Reduce bugs and repetitive tasks
