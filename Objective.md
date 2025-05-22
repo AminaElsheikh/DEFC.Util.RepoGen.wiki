@@ -13,18 +13,6 @@ Writing repository classes and mapping stored procedures manually is time-consum
 
 ---
 
-## 🔍 Use Cases
-
-| Use Case | How RepoGen Helps |
-|----------|-------------------|
-| 🧱 Enforce architecture | Generates code in well-organized folders with separation of concerns |
-| 🌀 Accelerate development | Eliminates boilerplate code and speeds up repository creation |
-| 🧬 Stored procedures integration | Connects to SQL Server and maps stored procedures into repositories |
-| ⚙️ DevOps friendly | Fully CLI-based; integrates into scripts or batch operations |
-| 🔐 Secure environments | Runs entirely offline with no external dependencies |
-
----
-
 ## Example
 
 Manually writing this:
