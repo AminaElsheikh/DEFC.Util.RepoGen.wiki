@@ -20,6 +20,7 @@ Welcome to the DEFC.Util.RepoGen wiki!
 | [🐞 Troubleshooting](Troubleshooting) | Error handling and common issues |
 | [💡 Examples](Examples) | Sample usage and starter projects |
 | [📝 License](License) | Elastic License 2.0 terms |
+| [📝 RepoGen CLI Commands Table](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/blob/main/RepoGenCLICommandsTable.md) | Table with commands and Usage]
 | [⚙️ Step-by-step practice sample guide](https://github.com/AminaElsheikh/DEFC.Util.RepoGen-SampleStore) | Store App Sample |
 | [⚙️ Step-by-step practice sample with MODEL_CUSOM guide](https://github.com/AminaElsheikh/DEFC.Util.RepoGen-SampleStore/blob/main/Custom-Model-README.md) | Store App Sample using CUSOM model|
 | [❓ FAQ](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/blob/main/FAQ.md) | Frequently Asked Questions |
