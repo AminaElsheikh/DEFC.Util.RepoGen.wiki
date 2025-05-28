@@ -1,7 +1,22 @@
 
 Welcome to the DEFC.Util.RepoGen wiki! 
 
-**DEFC.Util.RepoGen** is a powerful .NET CLI & NuGet tool that automates repository and Unit of Work generation, tailored for SQL Server stored procedures. It helps developers build scalable, maintainable apps using clean architecture principles.
+**DEFC.Util.RepoGen** is one of **DEFC utilities** packages. It is a .NET CLI tool and NuGet package that helps developers quickly generate **repositories** and **Unit of Work** classes 
+that **map** to **SQL Server stored procedures(SP)**. It is designed to automate repetitive tasks, reduce boilerplate code, and maintain a 
+clean architecture within .NET applications.
+
+This tool empowers development teams to enforce consistent patterns, improve productivity, and accelerate the creation of scalable 
+applications that interact with databases via stored procedures.
+
+The tool organizes generated code into seven main folders to promote clean architecture and maintainability:
+
+- **Repositories** – Concrete implementations for data access operations.
+- **IRepositories** – Interfaces defining repository contracts.
+- **DbContext** – Centralized configuration and connection management.
+- **UnitOfWork** – Coordinates transactional operations across repositories.
+- **Models** – Domain entities mapped to database structures.
+- **DTOs** – Data transfer objects for client-facing and API-layer interactions.
+- **Services** – Business logic and application service layer implementations.
 
 > ✅ Created by **Amina El-Sheikh**
 
