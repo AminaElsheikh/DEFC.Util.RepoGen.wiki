@@ -1,7 +1,7 @@
 ## 📋 RepoGen CLI Shorthands Table
 
 |**Flag Type**| **Command** | **Shorthand** |**Description**|
-||-------------|---------------|---------------|
+|-------------|-------------|---------------|---------------|
 |Stored Procedure|--sp|-sp|Define Stored Procedure|
 |Table|--tbl|-t|Define table|
 |Repository|--repo|-r|Define repository|
