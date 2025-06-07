@@ -1,11 +1,11 @@
 ### ✅ RepoGen Command Summary
-| **Command** | **Description** | **Sample Usage** |**Shorthand Usage**|
-|-------------|------------------|------------------|------------------|
-| `initial` | Creates the initial `RepoGen.json` config file. | `dotnet tool run RepoGen initial` |`dotnet tool run RepoGen initial`|
-| `initial --force` or `initial -f` | Reinitializes RepoGen, overwriting existing setup. | `dotnet tool run RepoGen initial --force` |`dotnet tool run RepoGen initial -f`|
-| `structure set` | Sets up the folder structure based on selected model in `RepoGen.json`. | `dotnet tool run RepoGen structure set` | `dotnet tool run RepoGen structure set`|
-| `structure test` | Tests whether the selected folder structure is valid. | `dotnet tool run RepoGen structure test` |`dotnet tool run RepoGen structure test`|
-| `test db-connection` | Tests the DB connection string from `RepoGen.json`. | `dotnet tool run RepoGen test db-connection` |`dotnet tool run RepoGen test db-connection`|
+|**Feature**| **Command** |**Sample Usage** |**Shorthand Usage**|
+|-------------|-------------|------------------|------------------|
+| Initialization| `initial` |`dotnet tool run RepoGen initial` | __ |
+| Re-init (force)| `initial --force` or `initial -f` |`dotnet tool run RepoGen initial --force` |`dotnet tool run RepoGen initial -f`|
+|Structure Setup| `structure set` | `dotnet tool run RepoGen structure set` | `dotnet tool run RepoGen structure set`|
+|Structure Test| `structure test` | `dotnet tool run RepoGen structure test` | __ |
+|DB Connection Test| `test db-connection` | `dotnet tool run RepoGen test db-connection` | __ |
 
 ### 🏗️ Generation Commands
 | **Command** | **Description** | **Sample Usage** |**Shorthand Usage**|
