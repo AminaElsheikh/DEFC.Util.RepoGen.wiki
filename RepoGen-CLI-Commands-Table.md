@@ -1,5 +1,5 @@
 ### ✅ RepoGen Command Summary
-| **Command** | **Description** | **Sample Usage** |**shorthand Usage**|
+| **Command** | **Description** | **Sample Usage** |**Shorthand Usage**|
 |-------------|------------------|------------------|------------------|
 | `initial` | Creates the initial `RepoGen.json` config file. | `dotnet tool run RepoGen initial` |`dotnet tool run RepoGen initial`|
 | `initial --force` or `initial -f` | Reinitializes RepoGen, overwriting existing setup. | `dotnet tool run RepoGen initial --force` |`dotnet tool run RepoGen initial -f`|
@@ -8,11 +8,11 @@
 | `test db-connection` | Tests the DB connection string from `RepoGen.json`. | `dotnet tool run RepoGen test db-connection` |`dotnet tool run RepoGen test db-connection`|
 
 ### 🏗️ Generation Commands
-| **Command** | **Description** | **Sample Usage** |
-|-------------|------------------|------------------|
-| `add --repo <RepoName>` | Adds a new repository interface and implementation. | `dotnet tool run RepoGen add --repo Order` |
-| `add --uow` | Adds a Unit of Work class to coordinate repositories. | `dotnet tool run RepoGen add --uow` |
-| `add --crud` | Adds a generic CRUD repository base. | `dotnet tool run RepoGen add --crud` |
+| **Command** | **Description** | **Sample Usage** |**Shorthand Usage**|
+|-------------|------------------|------------------|------------------|
+| `add --repo <RepoName>` | Adds a new repository interface and implementation. | `dotnet tool run RepoGen add --repo Order` |`dotnet tool run RepoGen add -r Order`|
+| `add --uow` | Adds a Unit of Work class to coordinate repositories. | `dotnet tool run RepoGen add --uow` |`dotnet tool run RepoGen add -u`|
+| `add --crud` | Adds a generic CRUD repository base. | `dotnet tool run RepoGen add --crud` | `dotnet tool run RepoGen add -c`|
 
 ### 🔁 Stored Procedure Mapping
 | **Command** | **Description** | **Sample Usage** |
