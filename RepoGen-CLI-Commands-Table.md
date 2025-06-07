@@ -22,10 +22,10 @@
 | `remove --sp <SPName> --repo <RepoName>` | Removes a stored procedure mapping from a repository. | `dotnet tool run RepoGen remove --sp sp_DeleteOrder --repo Order` |
 
 ### 🧬 CRUD Generation
-| **Command** | **Description** | **Sample Usage** |
-|-------------|------------------|------------------|
-| `crud --tbl <TableName> --service <ServiceName>` | Generates CRUD operations for a table. | `dotnet tool run RepoGen crud --tbl Orders --service Order` |
-| `crud --tbl <TableName> --service <ServiceName> --force` | Regenerates CRUD code (overwriting existing). | `dotnet tool run RepoGen crud --tbl Orders --service Order --force` |
+| **Command** | **Description** | **Sample Usage** |**Shorthand Usage**|
+|-------------|------------------|------------------|------------------|
+| `crud --tbl <TableName> --service <ServiceName>` | Generates CRUD operations for a table. | `dotnet tool run RepoGen crud --tbl Orders --service Order` | `dotnet tool run RepoGen crud -t Orders -s Order` |
+| `crud --tbl <TableName> --service <ServiceName> --force` | Regenerates CRUD code (overwriting existing). | `dotnet tool run RepoGen crud --tbl Orders --service Order --force` | `dotnet tool run RepoGen crud -t Orders -s Order -f` |
 
 ### 🔁 Reset Commands
 | **Command** | **Description** | **Sample Usage** |
