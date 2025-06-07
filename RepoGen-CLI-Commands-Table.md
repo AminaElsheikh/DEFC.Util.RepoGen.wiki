@@ -18,8 +18,9 @@
 |**Feature**| **Command** | **Sample Usage** |**Shorthand Usage**|
 |-------------|------------------|------------------|------------------|
 |Map SP to Repo| `map --sp <SPName> --repo <RepoName>` | `dotnet tool run RepoGen map --sp sp_InsertOrder --repo Order` |`dotnet tool run RepoGen map -sp sp_InsertOrder -r Order` |
-|Map SP to Repo + controller| `map --sp <SPName> --repo <RepoName> --controller <ControllerName> --endpoint <EndpointName> --<Method>` | `dotnet tool run RepoGen map --sp sp_InsertOrder --repo Order --controller Order --endpoint InsertOrder --post`|`dotnet tool run RepoGen map -sp sp_InsertOrder -r Order -c Order -ep InsertOrder -p` |
+|Map SP to Repo + Controller| `map --sp <SPName> --repo <RepoName> --controller <ControllerName> --endpoint <EndpointName> --<Method>` | `dotnet tool run RepoGen map --sp sp_InsertOrder --repo Order --controller Order --endpoint InsertOrder --post`|`dotnet tool run RepoGen map -sp sp_InsertOrder -r Order -c Order -ep InsertOrder -p` |
 |Remap SP to Repo (overwrites the previous mapping)| `re-map --sp <SPName> --repo <RepoName>` | `dotnet tool run RepoGen re-map --sp sp_UpdateOrder --repo Order` |`dotnet tool run RepoGen re-map -sp sp_UpdateOrder -r Order` |
+|Remap SP to Repo + Controller| `re-map --sp <SPName> --repo <RepoName> --controller <ControllerName> --endpoint <EndpointName> --<Method>` | `dotnet tool run RepoGen re-map --sp sp_InsertOrder --repo Order --controller Order --endpoint InsertOrder --post`|`dotnet tool run RepoGen re-map -sp sp_InsertOrder -r Order -c Order -ep InsertOrder -p` |
 |Remove SP from Repo| `remove --sp <SPName> --repo <RepoName>` | `dotnet tool run RepoGen remove --sp sp_DeleteOrder --repo Order` | `dotnet tool run RepoGen remove -sp sp_DeleteOrder -r Order` |
 
 ### 🧬 CRUD Generation
