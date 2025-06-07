@@ -32,19 +32,19 @@
 |Force CRUD Service + Controller| `crud --tbl <TableName> --service <ServiceName> --controller <ControllerName> --force` | `dotnet tool run RepoGen crud --tbl Orders --service Order --controller Orders --force` | `dotnet tool run RepoGen crud -t Orders -s Order -c Orders -f` |
 
 ### 🔁 Reset Commands
-| **Command** | **Description** | **Sample Usage** |**Shorthand Usage**|
+|**Feature**| **Command** | **Sample Usage** |**Shorthand Usage**|
 |-------------|------------------|------------------|------------------|
-| `reset --uow` | Resets the existing Unit of Work class. | `dotnet tool run RepoGen reset --uow` | `dotnet tool run RepoGen reset -u` |
-| `reset --crud` | Resets the generic CRUD repository. | `dotnet tool run RepoGen reset --crud` |`dotnet tool run RepoGen reset -c` |
+|Reset UoW| `reset --uow` | `dotnet tool run RepoGen reset --uow` | `dotnet tool run RepoGen reset -u` |
+|Reset CRUD Repo| `reset --crud` | `dotnet tool run RepoGen reset --crud` |`dotnet tool run RepoGen reset -c` |
 
 ### 📄 Batch Operations
-| **Command** | **Description** | **Sample Usage** |**Shorthand Usage**|
+|**Feature**| **Command** | **Sample Usage** |**Shorthand Usage**|
 |-------------|------------------|------------------|------------------|
-| `add --batch <BatchFileName>` | Adds a batch file sample (without extension). | `dotnet tool run RepoGen add --batch orders_batch` |`dotnet tool run RepoGen add -b orders_batch` |
-| `batch --file <BatchFileName>` | Executes a batch of commands from a JSON file. | `dotnet tool run RepoGen batch --file orders_batch` |`dotnet tool run RepoGen batch -f orders_batch` |
+|Add Batch File| `add --batch <BatchFileName>` | `dotnet tool run RepoGen add --batch orders_batch` |`dotnet tool run RepoGen add -b orders_batch` |
+|Run Batch| `batch --file <BatchFileName>` | `dotnet tool run RepoGen batch --file orders_batch` |`dotnet tool run RepoGen batch -f orders_batch` |
 
 ### 🔍 Help & Version
-| **Command** | **Description** | **Sample Usage** |
-|-------------|------------------|------------------|
-| `help` | Lists available commands and usage info. | `dotnet tool run RepoGen help` |
-| `--version` | Shows the currently installed version of the tool. | `dotnet tool run RepoGen --version` |
+|**Feature**| **Command** | **Sample Usage** |**Shorthand Usage**|
+|-------------|------------------|------------------|------------------|
+|Show Help| `help` |`dotnet tool run RepoGen help` | __ |
+|Show Version| `--version` |`dotnet tool run RepoGen --version` | __ |
