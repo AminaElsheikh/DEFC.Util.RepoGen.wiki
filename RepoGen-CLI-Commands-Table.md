@@ -28,16 +28,16 @@
 | `crud --tbl <TableName> --service <ServiceName> --force` | Regenerates CRUD code (overwriting existing). | `dotnet tool run RepoGen crud --tbl Orders --service Order --force` | `dotnet tool run RepoGen crud -t Orders -s Order -f` |
 
 ### 🔁 Reset Commands
-| **Command** | **Description** | **Sample Usage** |
-|-------------|------------------|------------------|
-| `reset --uow` | Resets the existing Unit of Work class. | `dotnet tool run RepoGen reset --uow` |
-| `reset --crud` | Resets the generic CRUD repository. | `dotnet tool run RepoGen reset --crud` |
+| **Command** | **Description** | **Sample Usage** |**Shorthand Usage**|
+|-------------|------------------|------------------|------------------|
+| `reset --uow` | Resets the existing Unit of Work class. | `dotnet tool run RepoGen reset --uow` | `dotnet tool run RepoGen reset -u` |
+| `reset --crud` | Resets the generic CRUD repository. | `dotnet tool run RepoGen reset --crud` |`dotnet tool run RepoGen reset -c` |
 
 ### 📄 Batch Operations
-| **Command** | **Description** | **Sample Usage** |
-|-------------|------------------|------------------|
-| `add --batch <BatchFileName>` | Adds a batch file sample (without extension). | `dotnet tool run RepoGen add --batch orders_batch` |
-| `batch --file <BatchFileName>` | Executes a batch of commands from a JSON file. | `dotnet tool run RepoGen batch --file orders_batch` |
+| **Command** | **Description** | **Sample Usage** |**Shorthand Usage**|
+|-------------|------------------|------------------|------------------|
+| `add --batch <BatchFileName>` | Adds a batch file sample (without extension). | `dotnet tool run RepoGen add --batch orders_batch` |`dotnet tool run RepoGen add -b orders_batch` |
+| `batch --file <BatchFileName>` | Executes a batch of commands from a JSON file. | `dotnet tool run RepoGen batch --file orders_batch` |`dotnet tool run RepoGen batch -f orders_batch` |
 
 ### 🔍 Help & Version
 | **Command** | **Description** | **Sample Usage** |
