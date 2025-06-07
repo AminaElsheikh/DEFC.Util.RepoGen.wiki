@@ -1,5 +1,3 @@
-## 📋 RepoGen CLI Shorthands Table
-
 |**Flag Type**| **Command** | **Shorthand** |**Description**|
 |-------------|-------------|---------------|---------------|
 |Stored Procedure|--sp|-sp|Define Stored Procedure|
