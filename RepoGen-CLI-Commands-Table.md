@@ -1,6 +1,6 @@
 ### ✅ RepoGen Command Summary
-| **Command** | **Description** | **Sample Usage** ||
-|-------------|------------------|------------------||
+| **Command** | **Description** | **Sample Usage** |**shorthand Usage**|
+|-------------|------------------|------------------|------------------|
 | `initial` | Creates the initial `RepoGen.json` config file. | `dotnet tool run RepoGen initial` ||
 | `initial --force` or `initial -f` | Reinitializes RepoGen, overwriting existing setup. | `dotnet tool run RepoGen initial --force` ||
 | `structure set` | Sets up the folder structure based on selected model in `RepoGen.json`. | `dotnet tool run RepoGen structure set` ||
