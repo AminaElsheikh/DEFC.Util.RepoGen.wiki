@@ -28,6 +28,8 @@
 |-------------|------------------|------------------|------------------|
 |CRUD + Service| `crud --tbl <TableName> --service <ServiceName>` | `dotnet tool run RepoGen crud --tbl Orders --service Order` | `dotnet tool run RepoGen crud -t Orders -s Order` |
 |Force CRUD + Service| `crud --tbl <TableName> --service <ServiceName> --force` |  `dotnet tool run RepoGen crud --tbl Orders --service Order --force` | `dotnet tool run RepoGen crud -t Orders -s Order -f` |
+|CRUD Service + Controller| `crud --tbl <TableName> --service <ServiceName> --controller <ControllerName>` | `dotnet tool run RepoGen crud --tbl Orders --service Order --controller Orders` | `dotnet tool run RepoGen crud -t Orders -s Order -c Orders` |
+|Force CRUD Service + Controller| `crud --tbl <TableName> --service <ServiceName> --controller <ControllerName> --force` | `dotnet tool run RepoGen crud --tbl Orders --service Order --controller Orders --force` | `dotnet tool run RepoGen crud -t Orders -s Order -c Orders -f` |
 
 ### 🔁 Reset Commands
 | **Command** | **Description** | **Sample Usage** |**Shorthand Usage**|
