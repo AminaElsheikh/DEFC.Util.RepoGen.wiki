@@ -8,11 +8,11 @@
 |DB Connection Test| `test db-connection` | `dotnet tool run RepoGen test db-connection` | __ |
 
 ### 🏗️ Generation Commands
-| **Command** | **Description** | **Sample Usage** |**Shorthand Usage**|
+|**Feature**| **Command** | **Sample Usage** |**Shorthand Usage**|
 |-------------|------------------|------------------|------------------|
-| `add --repo <RepoName>` | Adds a new repository interface and implementation. | `dotnet tool run RepoGen add --repo Order` |`dotnet tool run RepoGen add -r Order`|
-| `add --uow` | Adds a Unit of Work class to coordinate repositories. | `dotnet tool run RepoGen add --uow` |`dotnet tool run RepoGen add -u`|
-| `add --crud` | Adds a generic CRUD repository base. | `dotnet tool run RepoGen add --crud` | `dotnet tool run RepoGen add -c`|
+|Add New Repo| `add --repo <RepoName>` | `dotnet tool run RepoGen add --repo Order` |`dotnet tool run RepoGen add -r Order`|
+|Add UoW| `add --uow` | `dotnet tool run RepoGen add --uow` |`dotnet tool run RepoGen add -u`|
+|Add Generic CRUD Repo| `add --crud` | `dotnet tool run RepoGen add --crud` | `dotnet tool run RepoGen add -c`|
 
 ### 🔁 Stored Procedure Mapping
 | **Command** | **Description** | **Sample Usage** |**Shorthand Usage**|
