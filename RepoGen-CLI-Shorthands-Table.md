@@ -6,6 +6,10 @@
 |Controller|--controller|-c|Define controller|
 |Endpoint|--endpoint|-ep|Define endpoint|
 |Service|--service|-s|Define service|
+|Unit of work|--uow|-u|Unit of work|
+|CRUD|--crud|-c|CRUD|
+|Batch|--batch|-b|Batch|
+|||||
 |POST|--post |-p|HttpPost method|
 |GET|--get | -g|HttpGet method|
 |PUT|--put | -u|HttpPut method|
