@@ -15,11 +15,11 @@
 |Add Generic CRUD Repo| `add --crud` | `dotnet tool run RepoGen add --crud` | `dotnet tool run RepoGen add -c`|
 
 ### 🔁 Stored Procedure Mapping
-| **Command** | **Description** | **Sample Usage** |**Shorthand Usage**|
+|**Feature**| **Command** | **Sample Usage** |**Shorthand Usage**|
 |-------------|------------------|------------------|------------------|
-| `map --sp <SPName> --repo <RepoName>` | Maps a stored procedure to a repository. | `dotnet tool run RepoGen map --sp sp_InsertOrder --repo Order` |`dotnet tool run RepoGen map -sp sp_InsertOrder -r Order` |
-| `re-map --sp <SPName> --repo <RepoName>` | Remaps an SP (overwrites the previous mapping). | `dotnet tool run RepoGen re-map --sp sp_UpdateOrder --repo Order` |`dotnet tool run RepoGen re-map -sp sp_UpdateOrder -r Order` |
-| `remove --sp <SPName> --repo <RepoName>` | Removes a stored procedure mapping from a repository. | `dotnet tool run RepoGen remove --sp sp_DeleteOrder --repo Order` | `dotnet tool run RepoGen remove -sp sp_DeleteOrder -r Order` |
+|Map SP to Repo| `map --sp <SPName> --repo <RepoName>` | `dotnet tool run RepoGen map --sp sp_InsertOrder --repo Order` |`dotnet tool run RepoGen map -sp sp_InsertOrder -r Order` |
+|Remap SP to Repo (overwrites the previous mapping)| `re-map --sp <SPName> --repo <RepoName>` | `dotnet tool run RepoGen re-map --sp sp_UpdateOrder --repo Order` |`dotnet tool run RepoGen re-map -sp sp_UpdateOrder -r Order` |
+|Remove SP from Repo| `remove --sp <SPName> --repo <RepoName>` | `dotnet tool run RepoGen remove --sp sp_DeleteOrder --repo Order` | `dotnet tool run RepoGen remove -sp sp_DeleteOrder -r Order` |
 
 ### 🧬 CRUD Generation
 | **Command** | **Description** | **Sample Usage** |**Shorthand Usage**|
