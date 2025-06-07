@@ -2,7 +2,7 @@
 
 | **Command** | **Shorthand** |**Description**|
 |-------------|---------------|---------------|
-|--post |-p|HttpPost Method|
-|--get | -g|HttpGet Method|
-|--put | -u|HttpPut Method|
-|--delete | -d|HttpDelete Method|
+|--post |-p|HttpPost method|
+|--get | -g|HttpGet method|
+|--put | -u|HttpPut method|
+|--delete | -d|HttpDelete method|
