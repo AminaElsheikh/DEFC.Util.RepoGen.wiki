@@ -9,7 +9,7 @@
 |Unit of work|--uow|-u|Unit of work|
 |CRUD|--crud|-c|CRUD|
 |Batch|--batch|-b|Batch|
-|||||
+|File|--file|-f|File|
 |POST|--post |-p|HttpPost method|
 |GET|--get | -g|HttpGet method|
 |PUT|--put | -u|HttpPut method|
