@@ -12,4 +12,4 @@
 |GET|--get | -g|HttpGet method|
 |PUT|--put | -u|HttpPut method|
 |DELETE|--delete | -d|HttpDelete method|
-|Force|--force|-f|enforce doing action|
+|Force|--force|-f|Enforce doing action|
