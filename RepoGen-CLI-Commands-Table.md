@@ -24,7 +24,7 @@
 |Remove SP from Repo| `remove --sp <SPName> --repo <RepoName>` | `dotnet tool run RepoGen remove --sp sp_DeleteOrder --repo Order` | `dotnet tool run RepoGen remove -sp sp_DeleteOrder -r Order` |
 
 ### 🧬 CRUD Generation
-|**Feature**| | **Command** | **Sample Usage** |**Shorthand Usage**|
+|**Feature** | **Command** | **Sample Usage** |**Shorthand Usage**|
 |-------------|------------------|------------------|------------------|
 |CRUD + Service| `crud --tbl <TableName> --service <ServiceName>` | `dotnet tool run RepoGen crud --tbl Orders --service Order` | `dotnet tool run RepoGen crud -t Orders -s Order` |
 |Force CRUD + Service| `crud --tbl <TableName> --service <ServiceName> --force` |  `dotnet tool run RepoGen crud --tbl Orders --service Order --force` | `dotnet tool run RepoGen crud -t Orders -s Order -f` |
