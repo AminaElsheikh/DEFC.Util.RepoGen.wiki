@@ -1,6 +1,3 @@
-## 📋 RepoGen CLI Commands Table
-
-
 ### ✅ RepoGen Command Summary
 | **Command** | **Description** | **Sample Usage** |
 |-------------|------------------|------------------|
