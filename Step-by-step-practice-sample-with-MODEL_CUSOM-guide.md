@@ -12,15 +12,15 @@ which automates repository and Unit of Work generation using **SQL Server stored
    - [✅ Step 1: Create the Database](#-step-1-create-the-database)
    - [✅ Step 2: Open the API Project](#-step-2-open-the-api-project)
    - [✅ Step 3: Packages to be installed](#-step-3-packages-to-be-installed)
-   - [✅ Step 4: Initialize the RepoGen tool](#-step-3-initialize-the-repogen-tool)
-   - [✅ Step 5: Review the Configuration](#-step-4-review-the-configuration)
-   - [✅ Step 6: Custmize the model](#-step-5-custmize-the-model)
-   - [✅ Step 7: Set-up app folder structure to CUSTOM_MODEL](#-step-6-set-up-app-folder-structure-to-custom_model)
-   - [✅ Step 8: Use CRUD option for ProductCategories](#-step-7-for-productcategories-table-will-use-crud-option)
-   - [✅ Step 9: Use Map option for Products, Orders, Customers](#-step-8-for-products-orders-customers-tables-will-use-map-option)
-   - [✅ Step 10: Use Batch option for OrderItems](#-step-9-for-orderitems-table-will-use-batch-option)
-   - [✅ Step 11: Explore the Generated Code](#-step-10-explore-the-generated-code--add-required-logics-and-validations)
-   - [✅ Step 12: Configure your application](#-step-11-configure-your-application)
+   - [✅ Step 4: Initialize the RepoGen tool](#-step-4-initialize-the-repogen-tool)
+   - [✅ Step 5: Review the Configuration](#-step-5-review-the-configuration)
+   - [✅ Step 6: Custmize the model](#-step-6-custmize-the-model)
+   - [✅ Step 7: Set-up app folder structure to CUSTOM_MODEL](#-step-7-set-up-app-folder-structure-to-custom_model)
+   - [✅ Step 8: Use CRUD option for ProductCategories](#-step-8-for-productcategories-table-will-use-crud-option)
+   - [✅ Step 9: Use Map option for Products, Orders, Customers](#-step-9-for-products-orders-customers-tables-will-use-map-option)
+   - [✅ Step 10: Use Batch option for OrderItems](#-step-10-for-orderitems-table-will-use-batch-option)
+   - [✅ Step 11: Explore the Generated Code](#-step-11-explore-the-generated-code--add-required-logics-and-validations)
+   - [✅ Step 12: Configure your application](#-step-12-configure-your-application)
 4. [🎯 Learning Objectives](#-learning-objectives)
 5. [📩 Questions?](#-questions)
 6. [🎯 Learning Outcome](#-learning-outcome)
@@ -105,7 +105,7 @@ Verify and update the following in the `RepoGen.json` file:
     "DBConfig": {
       "SchemaID": "1",
       "DBContextName": "Store",
-      // TO DO: Apply your connection data
+          // TO DO: Apply your connection data
       "ConnectionString": "Server=localhost;Database=SampleStore;User Id=admin;Password=secret;TrustServerCertificate=True"
     },
     "AppConfig": {
