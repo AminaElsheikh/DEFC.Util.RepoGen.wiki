@@ -14,5 +14,6 @@ The sample app includes:
 - **Basic Setup**: How to configure `RepoGen.json` for your project.
 - **Repository Generation**: Step-by-step instructions on generating repositories and mapping stored procedures.
 - **Unit of Work Implementation**: Example of integrating the unit of work pattern with the generated repositories.
+- **Endpoint Generation**: Step-by-step instructions on generating endpoints.
 
 Feel free to clone or fork the repository and explore in your own projects!
