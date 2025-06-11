@@ -14,6 +14,7 @@ This section covers common issues users might encounter while using the tool, al
 - Usage: dotnet tool run RepoGen help or See [Usage Guide](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/Usage) section.
 
 ### ❌ Error: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+
 **Cause:**
 
 - This error typically indicates one of the following:
