@@ -92,16 +92,7 @@ You can run the tool using any of the following:
 - Install the following NuGet packages:
   - `Microsoft.Data.SqlClient`
   - `Microsoft.EntityFrameworkCore.SqlServer`
-  - `Microsoft.EntityFrameworkCore` 
-
----
-
-## 🚀 Key Benefits
-- 🛠️ Automates repository and UoW generation mapped to SPs
-- 🧱 Enforces clean architecture via configurable structure models
-- 💨 Speeds up development and reduces repetitive boilerplate
-- 🧪 Ensures testability, modularity, and future-proofing
-
+  - `Microsoft.EntityFrameworkCore`  
 ---
 ## 📞 Contact
 If you have any questions, feedback, or need support, feel free to reach out:
