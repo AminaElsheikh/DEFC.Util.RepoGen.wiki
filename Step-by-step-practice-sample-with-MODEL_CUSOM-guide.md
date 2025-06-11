@@ -322,7 +322,7 @@ Look inside the following folders:
 
 | MODEL_CUSTOM (This images based on model customized in this sample)                 |
 |-------------------------|
-|![MODEL_CUSTOM](https://github.com/AminaElsheikh/DEFC.Util.RepoGen-SampleStore/blob/main/Img/MODEL_CUSTOM_Store.png)|
+|![MODEL_CUSTOM](https://github.com/AminaElsheikh/DEFC.Util.RepoGen-SampleStore/blob/main/Img/MODEL_CUSTOM_Store2.png)|
 
  
 ##  ✅ Step 11: Configure your application
