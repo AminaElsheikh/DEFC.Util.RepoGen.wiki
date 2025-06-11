@@ -3,7 +3,7 @@
 Welcome to the **SampleStore** onboarding project!  
 This task will introduce you to the powerful `.NET CLI` tool 
 [**DEFC.Util.RepoGen**](https://www.nuget.org/packages/DEFC.Util.RepoGen), 
-which automates repository and Unit of Work generation using **SQL Server stored procedures** [See RepoGen tool documentation](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/blob/main/README.md).
+which automates repository and Unit of Work generation using **SQL Server stored procedures** [See RepoGen tool documentation](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki).
 # 📑 Table of Contents
 
 1. [🧩 Scenario Title](#-scenario-title)
@@ -35,9 +35,9 @@ which automates repository and Unit of Work generation using **SQL Server stored
 You've joined the backend team of an online platform called **SampleStore**.  
 Your goal is to set up the data access layer using `DEFC.Util.RepoGen`, based on:
 
-- A sample SQL Server database (`SampleStore.sql`) that creates the store database with tables like 
+- A sample SQL Server database ([`SampleStore.sql`](https://github.com/AminaElsheikh/DEFC.Util.RepoGen-SampleStore/tree/main/DB)) that creates the store database with tables like 
   `Products`, `ProductCategories`, `Orders`, `Customers`,`OrderItems` and stored procedures.
-- A .NET Core API skeleton project (`SampleStore`)
+- A .NET Core API skeleton project ([`SampleStore`](https://github.com/AminaElsheikh/DEFC.Util.RepoGen-SampleStore/tree/main/SampleStore))
 You'll generate the necessary code structure without writing boilerplate repositories or services manually!
 
 ---
@@ -65,11 +65,11 @@ dotnet tool run RepoGen initial
 ```
 ### ✅ Step 4: Review the Configuration
 
-[See RepoGen Configuration](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/blob/main/RepoGen-Readme.md#-repogenjson--tool-configuration)
+[See RepoGen Configuration](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/Configuration)
 
 #### 🔧 RepoGen Configuration Checklist
 
-Please verify and update the following in the file:
+Verify and update the following in the `RepoGen.json` file:
 
 **Path:** `SampleStore/RepoGenTool/RepoGen.json`
 
@@ -247,6 +247,10 @@ dotnet tool run RepoGen add --batch batch-orderitems
       "Command": "add --repo <YourRepoName>"
     },
     {
+      "ID": "map-insert-endpoint",
+      "Command": "map --sp <YourStoredProcedureName> --repo <YourRepoName> --controller <ControllerName> --endpoint <EndpointName> --<Method>"
+    },
+    {
       "ID": "map-insert",
       "Command": "map --sp <YourStoredProcedureName> --repo <YourRepoName>"
     },
@@ -267,7 +271,7 @@ dotnet tool run RepoGen add --batch batch-orderitems
   ]
 }
 ```
-- Change in this file to be lke below:
+ - Change in this file to be like below:
 ```json
 {
   "Commands": [
@@ -277,28 +281,29 @@ dotnet tool run RepoGen add --batch batch-orderitems
     },
     {
       "ID": "map-insert-OrderItems",
-      "Command": "map --sp sp_CreateOrderItem --repo OrderItems"
+      "Command": "map --sp sp_CreateOrderItem --repo OrderItems --controller OrderItems --endpoint CreateOrderItem -p"
     },
     {
       "ID": "map-update-OrderItems",
-      "Command": "map --sp sp_UpdateOrderItem --repo OrderItems"
+      "Command": "map --sp sp_UpdateOrderItem --repo OrderItems --endpoint UpdateOrderItem -u"
     },
     {
       "ID": "map-delete-OrderItems",
-      "Command": "map --sp sp_DeleteOrderItem --repo OrderItems"
+      "Command": "map --sp sp_DeleteOrderItem --repo OrderItems --controller OrderItems --endpoint DeleteOrderItem --delete"
     },
     {
       "ID": "map-get-OrderItems",
-      "Command": "map --sp sp_GetOrderItemById --repo OrderItems"
+      "Command": "map --sp sp_GetOrderItemById --repo OrderItems -g"
     },
     {
       "ID": "map-get-all-OrderItems",
-      "Command": "map --sp sp_GetAllOrderItems --repo OrderItems"
+      "Command": "map --sp sp_GetAllOrderItems --repo OrderItems -c OrderItems -ep GetAllOrderItems --get"
     }
 
   ]
 }
 ```
+
 - Run batch of commands from a JSON file:
 ```bash
 dotnet tool run RepoGen batch --file batch-orderitems
