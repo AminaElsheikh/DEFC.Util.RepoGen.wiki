@@ -97,7 +97,7 @@ dotnet tool run RepoGen initial
 
 #### 🔧 RepoGen Configuration Checklist
 
-Please verify and update the following in the file:
+Verify and update the following in the `RepoGen.json` file:
 
 **Path:** `SampleStore/RepoGenTool/RepoGen.json`
 
@@ -237,6 +237,10 @@ dotnet tool run RepoGen add --batch batch-orderitems
     {
       "ID": "add-repo",
       "Command": "add --repo <YourRepoName>"
+    },
+    {
+      "ID": "map-insert-endpoint",
+      "Command": "map --sp <YourStoredProcedureName> --repo <YourRepoName> --controller <ControllerName> --endpoint <EndpointName> --<Method>"
     },
     {
       "ID": "map-insert",
