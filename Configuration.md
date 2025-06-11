@@ -3,6 +3,12 @@
 
 The `RepoGen.json` file is the primary configuration file used by the `DEFC.Util.RepoGen` tool. It allows you to customize key settings that define how the tool interacts with your database and structures the generated code.
 
+### Dynamic Creation of `RepoGen.json`
+When you first initialize the tool with the following command:
+
+```bash
+dotnet tool run RepoGen initial
+```
 ### Key Configuration Options:
 - **DBContextName**: The base name for your DBContext. The tool will automatically append "DBContext" to it.
 - **ConnectionString**: A valid connection string to your database.
@@ -59,10 +65,3 @@ The `RepoGen.json` file is the primary configuration file used by the `DEFC.Util
 - `101`: Logger for both Command & Batch
 - `102`: Command only
 - `103`: Batch only
-
-### Dynamic Creation of `RepoGen.json`
-When you first initialize the tool with the following command:
-
-```bash
-dotnet tool run RepoGen initial
-```
