@@ -11,15 +11,16 @@ which automates repository and Unit of Work generation using **SQL Server stored
 3. [🚀 Steps to Complete the Task](#-steps-to-complete-the-task)
    - [✅ Step 1: Create the Database](#-step-1-create-the-database)
    - [✅ Step 2: Open the API Project](#-step-2-open-the-api-project)
-   - [✅ Step 3: Initialize the RepoGen tool](#-step-3-initialize-the-repogen-tool)
-   - [✅ Step 4: Review the Configuration](#-step-4-review-the-configuration)
-   - [✅ Step 5: Custmize the model](#-step-5-custmize-the-model)
-   - [✅ Step 6: Set-up app folder structure to CUSTOM_MODEL](#-step-6-set-up-app-folder-structure-to-custom_model)
-   - [✅ Step 7: Use CRUD option for ProductCategories](#-step-7-for-productcategories-table-will-use-crud-option)
-   - [✅ Step 8: Use Map option for Products, Orders, Customers](#-step-8-for-products-orders-customers-tables-will-use-map-option)
-   - [✅ Step 9: Use Batch option for OrderItems](#-step-9-for-orderitems-table-will-use-batch-option)
-   - [✅ Step 10: Explore the Generated Code](#-step-10-explore-the-generated-code--add-required-logics-and-validations)
-   - [✅ Step 11: Configure your application](#-step-11-configure-your-application)
+   - [✅ Step 3: Packages to be installed](#-step-3-packages-to-be-installed)
+   - [✅ Step 4: Initialize the RepoGen tool](#-step-3-initialize-the-repogen-tool)
+   - [✅ Step 5: Review the Configuration](#-step-4-review-the-configuration)
+   - [✅ Step 6: Custmize the model](#-step-5-custmize-the-model)
+   - [✅ Step 7: Set-up app folder structure to CUSTOM_MODEL](#-step-6-set-up-app-folder-structure-to-custom_model)
+   - [✅ Step 8: Use CRUD option for ProductCategories](#-step-7-for-productcategories-table-will-use-crud-option)
+   - [✅ Step 9: Use Map option for Products, Orders, Customers](#-step-8-for-products-orders-customers-tables-will-use-map-option)
+   - [✅ Step 10: Use Batch option for OrderItems](#-step-9-for-orderitems-table-will-use-batch-option)
+   - [✅ Step 11: Explore the Generated Code](#-step-10-explore-the-generated-code--add-required-logics-and-validations)
+   - [✅ Step 12: Configure your application](#-step-11-configure-your-application)
 4. [🎯 Learning Objectives](#-learning-objectives)
 5. [📩 Questions?](#-questions)
 6. [🎯 Learning Outcome](#-learning-outcome)
@@ -50,7 +51,18 @@ You'll generate the necessary code structure without writing boilerplate reposit
 ### ✅ Step 2: Open the API Project
 - Frok and open the [`SampleStore`](https://github.com/AminaElsheikh/DEFC.Util.RepoGen-SampleStore/tree/main/SampleStore) solution in Visual Studio.
 - Review the structure — **do not manually add repositories or services**.
-### ✅ Step 3: Initialize the RepoGen tool
+
+
+### ✅ Step 3: Packages to be installed
+ - `Microsoft.Data.SqlClient`
+- `Microsoft.EntityFrameworkCore.SqlServer`
+- `Microsoft.EntityFrameworkCore`
+- `DEFC.Util.RepoGen`
+  ```bash
+  dotnet add package DEFC.Util.RepoGen --version 1.0.0-beta
+  ```
+
+### ✅ Step 4: Initialize the RepoGen tool
 - Open **Developer PowerShell for Visual Studio** *(`recommended`)* — provides better visualization and output formatting.
     - (OR) **.NET CLI** from terminal or command prompt *(`recommended`)* — provides better visualization and output formatting.		
     - (OR) **Package Manager Console** in Visual Studio.
@@ -62,7 +74,7 @@ You'll generate the necessary code structure without writing boilerplate reposit
 ```bash
 dotnet tool run RepoGen initial
 ```
-### ✅ Step 4: Review the Configuration
+### ✅ Step 5: Review the Configuration
 
 [See RepoGen Configuration](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/Configuration)
 
@@ -108,7 +120,7 @@ Verify and update the following in the `RepoGen.json` file:
   }
 }
 ```
-### ✅ Step 5: Custmize the model
+### ✅ Step 6: Custmize the model
 
 - Set your required folder structure as you want in `custom_model.json` file in path `SampleStore/RepoGenTool/Structure`
 ```json
@@ -159,7 +171,7 @@ Verify and update the following in the `RepoGen.json` file:
   }
 }
 ```
-### ✅ Step 6: Set-up app folder structure to CUSTOM_MODEL
+### ✅ Step 7: Set-up app folder structure to CUSTOM_MODEL
 
 ```bash
 dotnet tool run RepoGen structure set
@@ -173,7 +185,7 @@ dotnet tool run RepoGen structure set
 dotnet tool run RepoGen test db-connection
 ```
 
-### ✅ Step 7: For ProductCategories table will use CRUD option
+### ✅ Step 8: For ProductCategories table will use CRUD option
 
 - **Option 1:** *(Recommended)* use `crud` command with table `ProductCategories` with endpoint generator:  
 ```bash
@@ -184,7 +196,7 @@ dotnet tool run RepoGen crud --tbl ProductCategories --service ProductCategory -
 dotnet tool run RepoGen crud --tbl ProductCategories --service ProductCategory
 ```
 
-### ✅ Step 8: For `Products`, `Orders`, `Customers` tables will use Map option
+### ✅ Step 9: For `Products`, `Orders`, `Customers` tables will use Map option
 - use	`add` for creating `Products`,`Customers` and `Orders` Repository:
 
 ```bash
@@ -230,7 +242,7 @@ dotnet tool run RepoGen map --sp sp_GetOrderById --repo Orders -c Orders --endpo
 dotnet tool run RepoGen map --sp sp_UpdateOrder --repo Orders -u
 dotnet tool run RepoGen map -sp sp_DeleteOrder -r Orders -ep DeleteOrder -d
 ```
-### ✅ Step 9: For `OrderItems` table will use batch option
+### ✅ Step 10: For `OrderItems` table will use batch option
 - Add batch file called `batch-orderitems`.
 ```bash
 dotnet tool run RepoGen add --batch batch-orderitems
@@ -310,7 +322,7 @@ dotnet tool run RepoGen batch --file batch-orderitems
 - This will: 
     - Create OrderItems reposatory.
     - Map stored procedures for OrderItems written in `batch-orderitems.json`.
-## ✅ Step 10: Explore the Generated Code & Add required logics and validations
+## ✅ Step 11: Explore the Generated Code & Add required logics and validations
 Look inside the following folders:
 
 - Repositories
@@ -324,7 +336,7 @@ Look inside the following folders:
 |![MODEL_CUSTOM](https://github.com/AminaElsheikh/DEFC.Util.RepoGen-SampleStore/blob/main/Img/MODEL_CUSTOM_Store2.png)|
 
  
-##  ✅ Step 11: Configure your application
+##  ✅ Step 12: Configure your application
 This based on your application requirements.
 - Confuger database connection string in `appsettings.json` file.
 ```json
