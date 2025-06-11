@@ -122,6 +122,7 @@ Verify and update the following in the `RepoGen.json` file:
     "DBConfig": {
       "SchemaID": "1",
       "DBContextName": "Store",
+          // TO DO: Apply your connection data
       "ConnectionString": "Server=localhost;Database=SampleStore;User Id=admin;Password=secret;TrustServerCertificate=True"
     },
     "AppConfig": {
@@ -323,6 +324,7 @@ This based on your application requirements.
 ...............
   "AllowedHosts": "*",
   "ConnectionStrings": {
+      // TO DO: Apply your connection data
     "ConnectionString": "Server=SERVER_NAME;Database=DATABASE_NAME;User Id=USER_NAME;Password=PASSWORD;TrustServerCertificate=True"
 
   }
@@ -340,7 +342,7 @@ builder.Services.AddDbContext<StoreDBContext>(options =>
 ......................
 ```
 - Add any other configurations needed.
-
+- 
 ---
 
 ## 📚 For More Tool Training
