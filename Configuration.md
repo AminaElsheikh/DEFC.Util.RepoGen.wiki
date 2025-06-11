@@ -59,7 +59,7 @@ dotnet tool run RepoGen initial
 
 ```
 
-### 📌 Supported LoggerCode values:
+#### 📌 Supported LoggerCode values:
 
 - `100`: No logger
 - `101`: Logger for both Command & Batch
