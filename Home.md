@@ -50,6 +50,37 @@ The tool organizes generated code into seven main folders to promote clean archi
 - 🧪 Ensures testability, modularity, and future-proofing
 
 ---
+## 📞 Contact
+If you have any questions, feedback, or need support, feel free to reach out:
+
+- **GitHub**: [AminaElSheikh](https://github.com/AminaElSheikh)
+- **LinkedIn**: [Amina El-Sheikh](https://www.linkedin.com/in/amina-el-sheikh-05254884/)
+## 🐞 Issues
+If you encounter any bugs, have suggestions for new features, or need assistance with the tool, please open an issue in the GitHub repository.
+
+### How to Report an Issue
+1. **Check Existing Issues**: Before creating a new issue, please search through the [existing issues](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/issues) to see if your problem or question has already been addressed.
+2. **Provide Detailed Information**: When creating a new issue, provide as much detail as possible. Include information like:
+   - The version of the tool you're using
+   - A description of the problem or feature request
+   - Steps to reproduce the issue (if applicable)
+   - Any error messages or logs
+3. **Feature Requests**: If you'd like to request a new feature or improvement, feel free to create an issue with a description of the functionality you'd like to see.
+
+> It’s helpful if you can also attach an image or screenshot of the issue to provide more context.
+
+
+### How to Contribute
+If you're interested in contributing to the project, please follow these guidelines:
+1. **Fork the Repository**: Start by forking the project on GitHub.
+2. **Clone Your Fork**: Clone your fork to your local machine and create a new branch.
+3. **Make Your Changes**: Implement the changes or fix the bug you want to contribute.
+4. **Commit Your Changes**: Commit your changes to your branch.
+5. **Open a Pull Request**: Once you're ready, open a pull request to the main repository. Please ensure that your PR is well-documented and includes relevant information (e.g., fixes for bugs or explanations for new features).
+
+We welcome contributions and feedback to improve the tool!
+
+---
 
 ## 🔗 Related Packages
 - [DEFC.Util.DataValidation](https://www.nuget.org/packages/DEFC.Util.DataValidation)
