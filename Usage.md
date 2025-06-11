@@ -13,7 +13,7 @@ dotnet tool run RepoGen initial --force
 dotnet tool run RepoGen initial -f
 ```
 ### 🔧 2. Configuration
- Customize the 'RepoGen.json' file with your specific data and save the changes.  See [RepoGen.json – Tool Configuration](#-repogenjson--tool-configuration)
+ Customize the 'RepoGen.json' file with your specific data and save the changes.  See [RepoGen.json – Tool Configuration](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/Configuration)
 ### 🗂️ 3. Structure Setup
 - Generate the repository pattern folder structure:
 ```bash
