@@ -26,6 +26,7 @@ This section covers common issues users might encounter while using the tool, al
 
 **1- Check SQL Server instance status:**
 - Ensure the SQL Server instance is running. You can check the SQL Server instance status through **SQL Server Configuration Manager** or **Services in Windows**.
+
 **2- Verify the connection string:**
 - Double-check that the connection string in `RepoGen.json` is correct. Ensure the **server name**, **instance name**, and **authentication credentials** are valid.
 **3- Check SQL Server configuration:**
