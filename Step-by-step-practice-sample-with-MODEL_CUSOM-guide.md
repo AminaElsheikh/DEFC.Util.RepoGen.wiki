@@ -20,7 +20,6 @@ which automates repository and Unit of Work generation using **SQL Server stored
    - [✅ Step 9: Use Batch option for OrderItems](#-step-9-for-orderitems-table-will-use-batch-option)
    - [✅ Step 10: Explore the Generated Code](#-step-10-explore-the-generated-code--add-required-logics-and-validations)
    - [✅ Step 11: Configure your application](#-step-11-configure-your-application)
-   - [✅ Step 12: Wire It to the API](#-step-12-wire-it-to-the-api)
 4. [🎯 Learning Objectives](#-learning-objectives)
 5. [📩 Questions?](#-questions)
 6. [🎯 Learning Outcome](#-learning-outcome)
@@ -349,24 +348,6 @@ builder.Services.AddDbContext<StoreDBContext>(options =>
 ......................
 ```
 - Add any other configurations needed.
-
-## ✅ Step 12: Wire It to the API
-- Create a basic controllers called `Products`,`Customers` and `Orders`, etc.
-- Link them to unit of work class.
- ```C#
-    [ApiController]
-    [Route("api/[controller]")]
-    public class ProductsController : Controller
-    {
-        private readonly IUnitOfWork _unitOfWork; 
-        public ProductsController(IUnitOfWork unitOfWork)
-        {
-            _unitOfWork = unitOfWork;
-        }
-        .........
-    }
-```
-> ⚠️ **Important**: Open `ProductsController` in the **SampleStore** app, then **uncomment the code** to enable faster testing during development.
 
 ---
 ## 🎯 Learning Objectives
