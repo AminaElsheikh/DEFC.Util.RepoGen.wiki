@@ -100,8 +100,8 @@ Verify and update the following in the `RepoGen.json` file:
       "FoldersStructureModel": "MODEL_CUSTOM",
       "LoggerCode": "101",
       "Suffixes": {
-        "Model": "Entities",
-        "DTO": "Reuests"
+        "Model": "Entity",
+        "DTO": "Reuest"
  
       }
     }
