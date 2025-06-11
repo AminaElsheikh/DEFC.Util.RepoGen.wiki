@@ -209,6 +209,9 @@ Becuse There is a possibility of losing some files during the transfer process.
  "FoldersStructureModel": "MODEL_3",
 .....
 ```
+
+---
+
 ### 🔹 Can generate endpoints for CRUD?
 **Yes**, you can! You need to add controller name for it.
 ```bash
@@ -218,6 +221,9 @@ dotnet tool run RepoGen crud --tbl <YourTableName> --service <YourServiceName> -
 ```bash
 dotnet tool run RepoGen crud --tbl <YourTableName> --service <YourServiceName> --controller <YourControllerName> --force
 ```
+
+---
+
 ### 🔹 Can generate endpoints for repository?
 **Yes**, you can! You need to add controller name for it with the endpoint name and method type needed (post, get, put or delete).
 ```bash
@@ -226,6 +232,9 @@ dotnet tool run RepoGen map --sp <YourStoredProcedureName> --repo <YourRepoName>
 ```bash
 dotnet tool run RepoGen re-map --sp <YourStoredProcedureName> --repo <YourRepoName> --controller <ControllerName> --endpoint <EndpointName> --<Method>
 ```
+
+---
+
 ### 🔹 Want a Table with commands and Usage?
 For Table with commands and Usage [See](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/RepoGen-CLI-Commands-Table)
 For Table with Shorthands [See](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/RepoGen-CLI-Shorthands-Table)
