@@ -37,8 +37,8 @@ The tool organizes generated code into seven main folders to promote clean archi
 | [📝 License](License) | Elastic License 2.0 terms |
 | [📝 RepoGen CLI Commands Table](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/RepoGen-CLI-Commands-Table) | Table with commands and Usage |
 | [📝 RepoGen CLI Shorthands Table](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/RepoGen-CLI-Shorthands-Table) | Table with Shorthands |
-| [⚙️ Step-by-step practice sample guide](https://github.com/AminaElsheikh/DEFC.Util.RepoGen-SampleStore) | Store App Sample |
-| [⚙️ Step-by-step practice sample with MODEL_CUSOM guide](https://github.com/AminaElsheikh/DEFC.Util.RepoGen-SampleStore/blob/main/Custom-Model-README.md) | Store App Sample using CUSOM model|
+| [⚙️ Step-by-step practice sample guide](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/Step-by-step-practice-sample-guide) | Store App Sample |
+| [⚙️ Step-by-step practice sample with MODEL_CUSOM guide](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/Step-by-step-practice-sample-with-MODEL_CUSOM-guide) | Store App Sample using CUSOM model|
 | [❓ FAQ](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/FAQ) | Frequently Asked Questions |
 
 ---
