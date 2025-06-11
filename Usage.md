@@ -8,10 +8,7 @@ dotnet tool run RepoGen initial
 - Force re-initialize the tool (overwrites existing files):
 ```bash
 dotnet tool run RepoGen initial --force
-```
-```bash
-dotnet tool run RepoGen initial -f
-```
+``` 
 ### 🔧 2. Configuration
  Customize the 'RepoGen.json' file with your specific data and save the changes.  See [RepoGen.json – Tool Configuration](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/Configuration)
 ### 🗂️ 3. Structure Setup
@@ -33,24 +30,11 @@ dotnet tool run RepoGen  structure test
 ```bash
 dotnet tool run RepoGen add --uow
 ```
-- Force replace the existing Unit of Work class:
-```bash
-dotnet tool run RepoGen add --uow --force
-```
-```bash
-dotnet tool run RepoGen add --uow -f
-```
 - Add a generic CRUD repository:
 ```bash
 dotnet tool run RepoGen add --crud
 ```
-- Force replace the existing CRUD repository:
-```bash
-dotnet tool run RepoGen add --crud --force
-```
-```bash
-dotnet tool run RepoGen add --crud -f
-```
+
 - Add a new repository with unit of work (if not exists):
 ```bash
 dotnet tool run RepoGen add --repo <YourRepoName>
@@ -60,9 +44,17 @@ dotnet tool run RepoGen add --repo <YourRepoName>
 ```bash
 dotnet tool run RepoGen map --sp <YourStoredProcedureName> --repo <YourRepoName>
 ```
+- Map a stored procedure to a repository with controller endpoint:
+```bash
+dotnet tool run RepoGen map --sp <YourStoredProcedureName> --repo <YourRepoName> --controller <ControllerName> --endpoint <EndpointName> --<Method>
+```
 - Remap a stored procedure to a repository:
 ```bash
 dotnet tool run RepoGen re-map --sp <YourStoredProcedureName> --repo <YourRepoName>
+```
+- Remap a stored procedure to a repository with controller endpoint:
+```bash
+dotnet tool run RepoGen re-map --sp <YourStoredProcedureName> --repo <YourRepoName> --controller <ControllerName> --endpoint <EndpointName> --<Method>
 ```
 - Remove a mapped stored procedure:
 ```bash
@@ -73,11 +65,29 @@ dotnet tool run RepoGen remove --sp <YourStoredProcedureName> --repo <YourRepoNa
 ```bash
 dotnet tool run RepoGen crud --tbl <YourTableName> --service <YourServiceName>
 ```
+- Generate CRUD operations for a table with endpoint generator:
+```bash
+dotnet tool run RepoGen crud --tbl <YourTableName> --service <YourServiceName> --controller <YourControllerName>
+```
 - Force regenerate CRUD operations for a table:
 ```bash
 dotnet tool run RepoGen crud --tbl <YourTableName> --service <YourServiceName> --force
 ```
-### 📄 8. Batch Operations
+- Force regenerate CRUD operations for a table with endpoint generator:
+```bash
+dotnet tool run RepoGen crud --tbl <YourTableName> --service <YourServiceName>  --controller <YourControllerName> --force
+```
+### ♻️ 8. Reset
+
+* Reset exists Unit of Work class:
+```bash
+dotnet tool run RepoGen reset --uow
+```
+* Reset exists generic CRUD repository:
+```bash
+dotnet tool run RepoGen reset --crud
+```
+### 📄 9. Batch Operations
 - Add a batch file sample:
 ```bash
 dotnet tool run RepoGen add --batch <YourBatchFileWithoutExtension>_WITHOUT_EXTENSION
@@ -86,6 +96,7 @@ dotnet tool run RepoGen add --batch <YourBatchFileWithoutExtension>_WITHOUT_EXTE
 ```bash
 dotnet tool run RepoGen batch --file <YourBatchFileWithoutExtension>
 ```
+
 #### Batch File Sample
 ```json
 {
@@ -112,7 +123,7 @@ dotnet tool run RepoGen batch --file <YourBatchFileWithoutExtension>
     },
     {
       "ID": "map-get-all-OrderItems",
-      "Command": "map --sp sp_GetAllOrderItems --repo OrderItems"
+      "Command": "map --sp sp_GetAllOrderItems --repo OrderItems --controller OrderItems --endpoint --get"
     }
 
   ]
