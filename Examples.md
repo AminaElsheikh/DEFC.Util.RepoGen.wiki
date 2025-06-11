@@ -2,8 +2,6 @@
 ## 💡 Example Usage
 A sample application is available on GitHub to help you get started with `DEFC.Util.RepoGen`.
 
-### Sample Application
-
 You can find a sample app that demonstrates how to configure and use `DEFC.Util.RepoGen` 
 to generate repositories and unit of work patterns for SQL Server stored procedures.
 
