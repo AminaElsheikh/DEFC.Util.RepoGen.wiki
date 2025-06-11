@@ -23,6 +23,7 @@
 18. [🔹 Can generate endpoints for CRUD?](#-can-generate-endpoints-for-crud)
 19. [🔹 Can generate endpoints for repository?](#-can-generate-endpoints-for-repository)
 20. [🔹 Want a Table with commands and Usage?](#-want-a-table-with-commands-and-usage)
+21. [🔹 Can generate without endpoints?](#-Can-generate-without-endpoints)
 
 ### 🔹 What is DEFC.Util.RepoGen?
 `RepoGen` is a .NET CLI and NuGet tool that automatically generates repository and unit of work classes based on **SQL Server stored procedures**, following clean architecture principles.
@@ -67,7 +68,7 @@ Yes, under the [Elastic License 2.0](https://www.elastic.co/licensing/elastic-li
 
 ### 🔹 Can I define my own folder structure?
 Yes. Use `MODEL_CUSTOM` and configure `custom_model.json` and `structure_mapper.json`.
-A step by step paractice sample [Here →](https://github.com/AminaElsheikh/DEFC.Util.RepoGen-SampleStore/blob/main/Custom-Model-README.md)
+[A step by step paractice sample Here](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/Step-by-step-practice-sample-with-MODEL_CUSOM-guide)
 
 ---
 
@@ -101,7 +102,7 @@ dotnet tool run RepoGen batch --file <filename>
 - Validate the connection string
 - Enable remote access and TCP/IP in SQL Server Configuration Manager
 - Use dotnet tool run RepoGen test db-connection to test
-See DB connectio troubleshooting[Here →](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/blob/main/README.md#-troubleshooting--error-handling)
+[See DB connection troubleshooting Here](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/Troubleshooting)
 ---
 
 ### 🔹 How do I regenerate a repository or CRUD if it already exists?
@@ -238,3 +239,11 @@ dotnet tool run RepoGen re-map --sp <YourStoredProcedureName> --repo <YourRepoNa
 ### 🔹 Want a Table with commands and Usage?
 For Table with commands and Usage [See](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/RepoGen-CLI-Commands-Table)
 For Table with Shorthands [See](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/RepoGen-CLI-Shorthands-Table)
+
+---
+
+### 🔹 Can generate without endpoints?
+**Yes**, you can!
+```bash
+dotnet tool run RepoGen map --sp <YourStoredProcedureName> --repo <YourRepoName>
+```
