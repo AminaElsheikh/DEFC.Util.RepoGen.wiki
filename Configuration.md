@@ -13,7 +13,7 @@ dotnet tool run RepoGen initial
 - **DBContextName**: The base name for your DBContext. The tool will automatically append "DBContext" to it.
 - **ConnectionString**: A valid connection string to your database.
 - **Namespace**: The application namespace used in the generated code.
-- **FoldersStructureModel**: Choose between different folder structure models (e.g., `MODEL_1` for default, `MODEL_2` for layered, `MODEL_3` for hexagonal or [`MODEL_CUSTOM`](https://github.com/AminaElsheikh/DEFC.Util.RepoGen-SampleStore/blob/main/Custom-Model-README.md) for user-defined model). See: [Folder Structure Models](#-folder-structure-models)
+- **FoldersStructureModel**: Choose between different folder structure models (e.g., `MODEL_1` for default, `MODEL_2` for layered, `MODEL_3` for hexagonal or [`MODEL_CUSTOM`](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/Step-by-step-practice-sample-with-MODEL_CUSOM-guide) for user-defined model). See: [Folder Structure Models](#-folder-structure-models)
 - **LoggerCode**: Controls logger generation for Command (Individual CLI operations) & Batch (JSON-scripted multi-step executions).
 - **Suffixes**: Controls Suffixes for model and entity classes.
 
