@@ -51,7 +51,7 @@ Implements **Hexagonal (a.k.a. Onion) Architecture**, placing business logic at 
 
 ### 🧱 `MODEL_CUSTOM` – Custom User-Defined Structure
 
-[`MODEL_CUSTOM`](https://github.com/AminaElsheikh/DEFC.Util.RepoGen-SampleStore/blob/main/Custom-Model-README.md) allows you to define your **own folder structure** to fit your specific project architecture. 
+[`MODEL_CUSTOM`](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/Step-by-step-practice-sample-with-MODEL_CUSOM-guide) allows you to define your **own folder structure** to fit your specific project architecture. 
 This model is designed for advanced users or teams that already follow a customized layout and want to integrate `RepoGen` seamlessly.
 
 ✅ **Use When**:
