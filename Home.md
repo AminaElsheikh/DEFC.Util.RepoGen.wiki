@@ -92,7 +92,5 @@ We welcome contributions and feedback to improve the tool!
 - [DEFC.Util.DataValidation](https://www.nuget.org/packages/DEFC.Util.DataValidation)
 - [DEFC.Util.Generator](https://www.nuget.org/packages/DEFC.Util.Generator)
 
----
 
-> 💬 For help or contribution, visit the [Issues](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/issues) page or [Contact the Author](https://www.linkedin.com/in/amina-el-sheikh-05254884/)
 
