@@ -28,7 +28,7 @@ which automates repository and Unit of Work generation using **SQL Server stored
    - [Challenge 2: Remove Stored Procedure Mapping](#-challenge-2-remove-stored-procedure-mapping)
    - [Challenge 3: Force Overwrite Using --force or -f](#-challenge-3-force-overwrite-using---force-or--f)
    - [Challenge 4: Change Structure Model](#-challenge-4-change-structure-model)
-   - [Challenge 5: Change Structure Model to MODEL_CUSTOM](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/Step-by-step-practice-sample-with-MODEL_CUSOM-guide)
+   - [Challenge 5: Change Structure Model to MODEL_CUSTOM](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/Step-by-step-practice-sample-with-MODEL_CUSTOM-guide)
 7. [🎯 Learning Objectives](#-learning-objectives)
 8. [📩 Questions?](#-questions)
 9. [🎯 Learning Outcome](#-learning-outcome)
@@ -112,7 +112,7 @@ Verify and update the following in the `RepoGen.json` file:
 | `DTO` | ✅ Set      | Suffix for data transfer objects                                  | `DTO`                |
 
 
-> ℹ️ **Note:** Other folder models include [`MODEL_2`](#-step-10-explore-the-generated-code--add-required-logics-and-validations), [`MODEL_3`](#-step-10-explore-the-generated-code--add-required-logics-and-validations), and [`MODEL_CUSTOM`](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/Step-by-step-practice-sample-with-MODEL_CUSOM-guide).
+> ℹ️ **Note:** Other folder models include [`MODEL_2`](#-step-10-explore-the-generated-code--add-required-logics-and-validations), [`MODEL_3`](#-step-10-explore-the-generated-code--add-required-logics-and-validations), and [`MODEL_CUSTOM`](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/Step-by-step-practice-sample-with-MODEL_CUSTOM-guide).
 
 #### 📁 Example `RepoGen.json`
 
@@ -398,7 +398,7 @@ dotnet tool run RepoGen crud --tbl ProductCategories --service ProductCategory -
 > ⚠️ This overwrites existing files. Useful when structure or schema has changed.
 
 ### 🧱 Challenge 4: Change Structure Model
-- Try using `MODEL_2` (Layered), (Hexagonal) `MODEL_3` (Hexagonal) or [`MODEL_CUSTOM`](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/Step-by-step-practice-sample-with-MODEL_CUSOM-guide) and observe code layout changes.
+- Try using `MODEL_2` (Layered), (Hexagonal) `MODEL_3` (Hexagonal) or [`MODEL_CUSTOM`](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/Step-by-step-practice-sample-with-MODEL_CUSTOM-guide) and observe code layout changes.
 > ⚠️ This Challenge is the most critical
 1. Manually delete(or keep aside) previously generated folders (to avoid conflicts):
 ```bash
@@ -420,7 +420,7 @@ dotnet tool run RepoGen batch --file batch-orderitems
 ```
 5. Observe how the folder layout and organization differ from `MODEL_1`.
 
-> 🔁 You can also try `MODEL_3` (Hexagonal) or define your own using [`MODEL_CUSTOM`](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/Step-by-step-practice-sample-with-MODEL_CUSOM-guide).
+> 🔁 You can also try `MODEL_3` (Hexagonal) or define your own using [`MODEL_CUSTOM`](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/Step-by-step-practice-sample-with-MODEL_CUSTOM-guide).
 
 ---
 ## 🎯 Learning Objectives
