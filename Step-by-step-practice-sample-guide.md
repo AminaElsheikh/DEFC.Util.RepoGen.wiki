@@ -332,6 +332,8 @@ This based on your application requirements.
 }
 ```
 - Confuger database connection string in `Program.cs` file.
+- Add any other configurations needed.
+
 ```c#
 .....................
 var builder = WebApplication.CreateBuilder(args);
@@ -342,7 +344,7 @@ builder.Services.AddDbContext<StoreDBContext>(options =>
 );
 ......................
 ```
-- Add any other configurations needed.
+
 ##  ✅ Step 12: Final result
 
 ![PS](https://github.com/AminaElsheikh/DEFC.Util.RepoGen-SampleStore/blob/main/Img/Final_Result.png)
