@@ -43,11 +43,17 @@ The tool organizes generated code into seven main folders to promote clean archi
 
 ---
  
-## 🚀 Benefits
-- **Reduced Boilerplate**: Developers don't need to manually create the repository and methods for every stored procedure. The tool can automatically generate them.
-- **Enforces Clean Architecture**: The separation of concerns between database operations (in the repository) and business logic (in the service) is maintained.
-- **Promotes Maintainability**: When working with stored procedures, the tool keeps the codebase more organized and easier to maintain, as the SP logic is encapsulated in the repository.
-- **Speeds Up Development**: Instead of writing repetitive code, developers can focus more on writing business logic by using the generated repositories.
+## 🛠️ Key Features
+
+- ✅ **Automatic Repository Generation** – Generates repository classes mapped to SQL Server stored procedures.
+- ✅ **Unit of Work Integration** – Creates a `UnitOfWork` class to manage transactions across repositories.
+- ✅ **Stored Procedure Mapping** – Automates method creation inside repositories that correspond to stored procedures.
+- ✅ **CRUD Generator** – Generates full CRUD (Create, Read, Update, Delete) logic and models for SQL tables.
+- ✅ **Clean Architecture Support** – Supports multiple folder structures: Clean, Layered, Hexagonal, or Custom.
+- ✅ **Batch Command Execution** – Run multiple operations from a JSON batch script.
+- ✅ **Dynamic DTO & Model Generation** – Generates Data Transfer Objects and domain models from stored procedures or tables.
+- ✅ **Endpoint Creation** – Auto-generates RESTful controller endpoints (e.g., POST, GET, PUT, DELETE) alongside SP and CRUD mappings.
+- ✅ **Offline & Secure** – Operates fully offline with no external calls or telemetry.
 
 ---
 ## 📞 Contact
