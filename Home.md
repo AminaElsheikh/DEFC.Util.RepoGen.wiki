@@ -1,5 +1,5 @@
 
-## ℹ️ Welcome to the DEFC.Util.RepoGen wiki! 
+## ℹ️ Welcome to the DEFC.Util.RepoGen! 
 
 **DEFC.Util.RepoGen** is one of **DEFC utilities** packages. It is a .NET CLI tool and NuGet package that helps developers quickly generate **repositories** and **Unit of Work** classes 
 that **map** to **SQL Server stored procedures(SP)**. It is designed to automate repetitive tasks, reduce boilerplate code, and maintain a 
