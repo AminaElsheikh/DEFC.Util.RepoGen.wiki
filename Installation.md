@@ -54,6 +54,4 @@ dotnet new tool-manifest
 ```bash
 dotnet tool install --local DEFC.Util.RepoGen --version 1.0.0-beta
 ```
-## 🔧 RepoGen.json – Tool Configuration
-
-The `RepoGen.json` file is the primary configuration file used by the `DEFC.Util.RepoGen` tool. It allows you to customize key settings that define how the tool interacts with your database and structures the generated code.
+ 
