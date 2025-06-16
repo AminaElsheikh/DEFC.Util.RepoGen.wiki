@@ -68,7 +68,7 @@ Yes, under the [Elastic License 2.0](https://www.elastic.co/licensing/elastic-li
 
 ### 🔹 Can I define my own folder structure?
 Yes. Use `MODEL_CUSTOM` and configure `custom_model.json` and `structure_mapper.json`.
-[A step by step paractice sample Here](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/Step-by-step-practice-sample-with-MODEL_CUSOM-guide)
+[A step by step paractice sample Here](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/Step-by-step-practice-sample-with-MODEL_CUSTOM-guide)
 
 ---
 
