@@ -131,5 +131,24 @@ We welcome contributions and feedback to improve the tool!
 - [DEFC.Util.DataValidation](https://www.nuget.org/packages/DEFC.Util.DataValidation)
 - [DEFC.Util.Generator](https://www.nuget.org/packages/DEFC.Util.Generator)
 
+---
+## 📄 License
 
+Licensed under the Elastic License 2.0.
+See full license details [here](https://www.elastic.co/licensing/elastic-license).
+
+---
+## 👩‍💻 Author
+
+Amina El-Sheikh
+🔗 [GitHub](https://github.com/AminaElSheikh) • [LinkedIn](https://www.linkedin.com/in/amina-el-sheikh-05254884/)
+
+---
+## 🐞 Issues & Feedback
+
+Found a bug or want to contribute?
+📬 [Open an issue](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/issues)
+
+---
+> 🙏 Thank you for supporting the development of DEFC.Util.RepoGen. Let’s build clean, maintainable .NET applications together!
 
