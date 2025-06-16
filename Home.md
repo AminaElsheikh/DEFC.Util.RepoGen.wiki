@@ -70,7 +70,12 @@ Your feedback is valuable and will directly contribute to shaping the **final st
 | [❓ FAQ](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/FAQ) | Frequently Asked Questions |
 
 ---
- 
+ ## 🚀 Benefits
+- **Reduced Boilerplate**: Developers don't need to manually create the repository and methods for every stored procedure. The tool can automatically generate them.
+- **Enforces Clean Architecture**: The separation of concerns between database operations (in the repository) and business logic (in the service) is maintained.
+- **Promotes Maintainability**: When working with stored procedures, the tool keeps the codebase more organized and easier to maintain, as the SP logic is encapsulated in the repository.
+- **Speeds Up Development**: Instead of writing repetitive code, developers can focus more on writing business logic by using the generated repositories.
+---
 ## 🛠️ Key Features
 
 - ✅ **Automatic Repository Generation** – Generates repository classes mapped to SQL Server stored procedures.
