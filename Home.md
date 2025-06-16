@@ -122,7 +122,7 @@ Amina El-Sheikh
 
 Found a bug or want to contribute?
 📬 [Open an issue](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/issues)
-## 🐞 Issues
+ 
 If you encounter any bugs, have suggestions for new features, or need assistance with the tool, please open an issue in the GitHub repository.
 
 ### How to Report an Issue
