@@ -8,7 +8,7 @@ to generate repositories and unit of work patterns for SQL Server stored procedu
 - **Example Usage**: 
 > See the [Step-by-step practice sample repository guide](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/Step-by-step-practice-sample-guide)
 
-> See the [Step-by-step practice sample repository with MODEL_CUSOM  guide](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/Step-by-step-practice-sample-with-MODEL_CUSOM-guide)
+> See the [Step-by-step practice sample repository with MODEL_CUSOM  guide](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/Step-by-step-practice-sample-with-MODEL_CUSTOM-guide)
 
 The sample app includes:
 - **Basic Setup**: How to configure `RepoGen.json` for your project.
