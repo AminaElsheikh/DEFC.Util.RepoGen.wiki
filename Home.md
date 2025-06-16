@@ -20,10 +20,7 @@ The tool organizes generated code into seven main folders to promote clean archi
 - **UnitOfWork** – Coordinates transactional operations across repositories.
 - **Models** – Domain entities mapped to database structures.
 - **DTOs** – Data transfer objects for client-facing and API-layer interactions.
-- **Services** – Business logic and application service layer implementations.
-
-> ✅ Created by **Amina El-Sheikh**
-
+- **Services** – Business logic and application service layer implementations.  
 
 ## 🚧 Beta Version Notice
 > **🔬 This is a Beta Release**
@@ -101,6 +98,30 @@ If you have any questions, feedback, or need support, feel free to reach out:
 
 - **GitHub**: [AminaElSheikh](https://github.com/AminaElSheikh)
 - **LinkedIn**: [Amina El-Sheikh](https://www.linkedin.com/in/amina-el-sheikh-05254884/)
+
+---
+
+## 🔗 Related Packages
+- [DEFC.Util.DataValidation](https://www.nuget.org/packages/DEFC.Util.DataValidation)
+- [DEFC.Util.Generator](https://www.nuget.org/packages/DEFC.Util.Generator)
+
+---
+## 📄 License
+
+Licensed under the Elastic License 2.0.
+See full license details [here](https://www.elastic.co/licensing/elastic-license).
+
+---
+## 👩‍💻 Author
+
+Amina El-Sheikh
+🔗 [GitHub](https://github.com/AminaElSheikh) • [LinkedIn](https://www.linkedin.com/in/amina-el-sheikh-05254884/)
+
+---
+## 🐞 Issues & Feedback
+
+Found a bug or want to contribute?
+📬 [Open an issue](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/issues)
 ## 🐞 Issues
 If you encounter any bugs, have suggestions for new features, or need assistance with the tool, please open an issue in the GitHub repository.
 
@@ -126,29 +147,6 @@ If you're interested in contributing to the project, please follow these guideli
 
 We welcome contributions and feedback to improve the tool!
 
----
-
-## 🔗 Related Packages
-- [DEFC.Util.DataValidation](https://www.nuget.org/packages/DEFC.Util.DataValidation)
-- [DEFC.Util.Generator](https://www.nuget.org/packages/DEFC.Util.Generator)
-
----
-## 📄 License
-
-Licensed under the Elastic License 2.0.
-See full license details [here](https://www.elastic.co/licensing/elastic-license).
-
----
-## 👩‍💻 Author
-
-Amina El-Sheikh
-🔗 [GitHub](https://github.com/AminaElSheikh) • [LinkedIn](https://www.linkedin.com/in/amina-el-sheikh-05254884/)
-
----
-## 🐞 Issues & Feedback
-
-Found a bug or want to contribute?
-📬 [Open an issue](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/issues)
 
 ---
 > 🙏 Thank you for supporting the development of DEFC.Util.RepoGen. Let’s build clean, maintainable .NET applications together!
